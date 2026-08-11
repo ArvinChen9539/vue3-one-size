@@ -1,3 +1,5 @@
+
+
 # vue3-one-size
 [![NPM version](https://img.shields.io/npm/v/vue3-one-size.svg?style=flat)](https://npmjs.com/package/vue3-one-size) [![NPM downloads](https://img.shields.io/npm/dm/vue3-one-size.svg?style=flat)](https://npmjs.com/package/vue3-one-size)
 
@@ -23,7 +25,7 @@ use it locally:
 </template>
 
 <script>
-import OneSizeContainer from 'vue-one-size'
+import OneSizeContainer from 'vue3-one-size'
 
 export default {
   ...
